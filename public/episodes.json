@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-11-30T12:35:54.643Z",
+  "generatedAt": "2026-12-01T20:05:09.394Z",
   "items": [
+    {
+      "title": "NTN 604 -   Demandas, racks y sabotajes",
+      "description": "️ ¡10 minutos de noticias IA!  \r\n•   OpenAI vs Apple\r\n•   IA que mejora a la IA\r\n•   ¿Claude sabotea?\r\n•  ️ Blackwell en Shanghái\r\n•  ️ Bélgica frena a Google\r\n  https://www.ithinkdiff.com/openai-countersues-apple-suppliers-device-plans/\r\n  https://news.sulat.com/2026/11/29/deepmind-self-improvement/\r\n  https://tech.news.am/en/news/8249\r\n  https://casrai.org/news/nvidia-gb300-rack-shanghai-loan-filings-megaspeed-2026\r\n  https://www.trendingtopics.eu/belgium-halts-google-data-center-farciennes/",
+      "pubDate": "Mon, 30 Nov 2026 22:05:24 +0200",
+      "link": "https://www.ivoox.com/ntn-604-demandas-racks-sabotajes-audios-mp3_rf_184608874_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-604-demandas-racks-sabotajes_mf_184608874_feed_1.mp3",
+      "imageUrl": "https://static-2.ivoox.com/audios/5/b/b/b/5bbbb3be0d331bb4a4df60ed9a0f28f1_XXL.jpg",
+      "embedId": "184608874",
+      "embedUrl": "https://www.ivoox.com/player_ej_184608874_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 603 - ⚙️ Viernes técnico: un motor que no duerme",
       "description": "️ ¡Vuelven los viernes técnicos a NTN!   Y gracias por escucharnos\r\n  Jon Hoyt (GitHub) quemó su primer motor de agentes y lo rehízo: SQLite, worktrees, watchdogs y un revisor independiente\r\n✅ 137 commits verificados en una sola noche\r\n  Historia: el telar de Toyoda que sabía frenar\r\n  Agentes no confiables + software aburrido y confiable\r\n  Fuentes:\r\n• https://jonmagic.com/posts/building-a-continuous-software-engine-the-hard-way/\r\n• https://thisistheway.to/engine",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-1.ivoox.com/audios/c/8/7/c/c87c8ca6959e2b8cd7628cd406a75639_XXL.jpg",
       "embedId": "182517465",
       "embedUrl": "https://www.ivoox.com/player_ej_182517465_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 584 - ⚖️ Ganar el juicio, perder el juego - Parte 2",
-      "description": "¡Votá NTN como mejor podcast! https://go.ivoox.com/wv/premios26?c=5475\r\n\r\n ️ 1999: dos emuladores de PlayStation le ganan a Sony en la corte… y desaparecen igual.\r\n  2026: KytyPS5 y AnyPS5 llevan juegos de PS5 a la PC (con asterisco)\r\n⚖️ Sega, Connectix, la DMCA y Europa: qué se puede clonar y qué no\r\n  ¿Cuál es tu foso si tu producto ya es la especificación?\r\n\r\n  Fuentes:\r\n- github.com/KytyPS5/KytyPS5\r\n- github.com/boykopovar/AnyPS5\r\n- law.cornell.edu/uscode/text/17/1201",
-      "pubDate": "Sun, 18 Oct 2026 17:37:55 +0200",
-      "link": "https://www.ivoox.com/ntn-584-ganar-juicio-perder-audios-mp3_rf_182374486_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-584-ganar-juicio-perder_mf_182374486_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/8/e/e/7/8ee7ea0c43fee3e1ef7c326cbfbc3978_XXL.jpg",
-      "embedId": "182374486",
-      "embedUrl": "https://www.ivoox.com/player_ej_182374486_6_1.html?c1=d69776"
     }
   ]
 }
