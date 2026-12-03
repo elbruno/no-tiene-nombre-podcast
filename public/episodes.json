@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-01T20:05:09.394Z",
+  "generatedAt": "2026-12-03T01:14:53.949Z",
   "items": [
+    {
+      "title": "NTN 605 -   Células,   robots y   un Amazon open weight",
+      "description": "️ El 1 de diciembre fue el día de los pesos abiertos  \r\n  Amazon lanza Ergo, su primer modelo open weight\r\n  DeepMind libera CellGemma: predice cómo reaccionan las células\r\n  Robótica, 2ª categoría de datasets en Hugging Face\r\n⚡ Nvidia anuncia Nemotron 4\r\nFuentes:\r\n• https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\r\n• https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\r\n• https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "pubDate": "Wed, 02 Dec 2026 16:19:14 +0200",
+      "link": "https://www.ivoox.com/ntn-605-celulas-robots-y-audios-mp3_rf_184740376_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-605-celulas-robots-y_mf_184740376_feed_1.mp3",
+      "imageUrl": "https://static-1.ivoox.com/audios/4/3/4/a/434a4a39dba4aff9a40cfc9e4f0dd1da_XXL.jpg",
+      "embedId": "184740376",
+      "embedUrl": "https://www.ivoox.com/player_ej_184740376_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 604 -   Demandas, racks y sabotajes",
       "description": "️ ¡10 minutos de noticias IA!  \r\n•   OpenAI vs Apple\r\n•   IA que mejora a la IA\r\n•   ¿Claude sabotea?\r\n•  ️ Blackwell en Shanghái\r\n•  ️ Bélgica frena a Google\r\n  https://www.ithinkdiff.com/openai-countersues-apple-suppliers-device-plans/\r\n  https://news.sulat.com/2026/11/29/deepmind-self-improvement/\r\n  https://tech.news.am/en/news/8249\r\n  https://casrai.org/news/nvidia-gb300-rack-shanghai-loan-filings-megaspeed-2026\r\n  https://www.trendingtopics.eu/belgium-halts-google-data-center-farciennes/",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-1.ivoox.com/audios/2/3/f/2/23f24dd922cdd11d80ddb1c794e0eddc_XXL.jpg",
       "embedId": "182635619",
       "embedUrl": "https://www.ivoox.com/player_ej_182635619_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 585 -   El Login de Cartón",
-      "description": "☕  Un CEO descubrió Claude, vibe-codeó el panel de su cadena de cafés… ¡y dejó los datos en el login!  \r\n•   Lo encontraron por Instagram\r\n•   Kerckhoffs (1883): un login no es un candado\r\n• ✅ IA con criterio\r\n ️ ¡Votanos como mejor podcast! https://go.ivoox.com/wv/premios26?c=5475\r\n  Fuentes:\r\n• https://mybroadband.co.za/news/security/672647-ceo-of-top-south-african-coffee-franchise-responds-after-vibe-coded-web-application-exposed-sensitive-data.html\r\n• https://www.petitcolas.net/kerckhoffs/",
-      "pubDate": "Tue, 20 Oct 2026 23:12:24 +0200",
-      "link": "https://www.ivoox.com/ntn-585-el-login-carton-audios-mp3_rf_182517465_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-585-el-login-carton_mf_182517465_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/c/8/7/c/c87c8ca6959e2b8cd7628cd406a75639_XXL.jpg",
-      "embedId": "182517465",
-      "embedUrl": "https://www.ivoox.com/player_ej_182517465_6_1.html?c1=d69776"
     }
   ]
 }
