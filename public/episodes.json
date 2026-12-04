@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-03T01:14:53.949Z",
+  "generatedAt": "2026-12-04T03:42:44.328Z",
   "items": [
+    {
+      "title": "NTN 606 -   XBOX CLI: La Consola Llega a la Consola",
+      "description": "⌨️ ¡Express y bien geek! XBOX lanzó su CLI en public preview\r\n•   Scripts y agentes de IA con xbox --skill\r\n•  ️ Consolas retail como devkit y playtests de hasta 10.000 jugadores\r\n•   XNA 2006: la vez que XBOX ya abrió la puerta\r\n  Fuentes:\r\n• https://github.com/xbox/cli\r\n• https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/\r\n• https://x.com/asha_shar/status/2128202307942908195",
+      "pubDate": "Thu, 03 Dec 2026 16:55:48 +0200",
+      "link": "https://www.ivoox.com/ntn-606-xbox-cli-la-consola-audios-mp3_rf_184794675_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-606-xbox-cli-la-consola_mf_184794675_feed_1.mp3",
+      "imageUrl": "https://static-1.ivoox.com/audios/6/3/b/b/63bb1efb0ba7c3d7840a4bcb7d12efd8_XXL.jpg",
+      "embedId": "184794675",
+      "embedUrl": "https://www.ivoox.com/player_ej_184794675_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 605 -   Células,   robots y   un Amazon open weight",
       "description": "️ El 1 de diciembre fue el día de los pesos abiertos  \r\n  Amazon lanza Ergo, su primer modelo open weight\r\n  DeepMind libera CellGemma: predice cómo reaccionan las células\r\n  Robótica, 2ª categoría de datasets en Hugging Face\r\n⚡ Nvidia anuncia Nemotron 4\r\nFuentes:\r\n• https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\r\n• https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\r\n• https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-2.ivoox.com/audios/9/5/a/d/95ad0cdba37e50fce910bfabf5801009_XXL.jpg",
       "embedId": "182748986",
       "embedUrl": "https://www.ivoox.com/player_ej_182748986_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 586 -   PHP2Shell: el parche llegó tarde",
-      "description": "PHP2Shell: dos bugs críticos en PHP, explotados 4 días antes del parche  \r\n•   La IA los encontró… y también acelera a los atacantes\r\n•   El honeypot de AWS que los vio venir\r\n•  ️ Qué hacer hoy\r\n ️ ¡Votá NTN en los Premios iVoox! https://go.ivoox.com/wv/premios26?c=5475\r\n  Fuentes:\r\n• https://www.wiz.io/blog/php2shell-php-rce\r\n• https://www.php.net/archive/2026.php#2026-10-21-5\r\n• https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
-      "pubDate": "Thu, 22 Oct 2026 16:50:01 +0200",
-      "link": "https://www.ivoox.com/ntn-586-php2shell-parche-llego-audios-mp3_rf_182635619_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-586-php2shell-parche-llego_mf_182635619_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/2/3/f/2/23f24dd922cdd11d80ddb1c794e0eddc_XXL.jpg",
-      "embedId": "182635619",
-      "embedUrl": "https://www.ivoox.com/player_ej_182635619_6_1.html?c1=d69776"
     }
   ]
 }
