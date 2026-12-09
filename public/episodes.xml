@@ -24,6 +24,43 @@ https://notienenombre.com/]]></description>
 <itunes:email><![CDATA[bcapuano@gmail.com]]></itunes:email>
 </itunes:owner>
 <item>
+<title><![CDATA[NTN 608 -   Agent Swarms: Más Agentes o Más Tokens?]]></title>
+<link>https://www.ivoox.com/ntn-608-agent-swarms-mas-agentes-audios-mp3_rf_185104614_1.html</link>
+<enclosure url="https://www.ivoox.com/ntn-608-agent-swarms-mas-agentes_mf_185104614_feed_1.mp3" type="audio/mpeg" length="12675360"/>
+<description><![CDATA[  ¡Episodio express sobre agent swarms!
+•   Las 4 piezas: coordinador, workers aislados, pizarra compartida y verificador
+•   Hearsay-II (1976): la pizarra original
+•   ¿El doble de rápido? Sí. ¿El doble de tokens? También
+•   Ya se puede entrenar a los agentes para colaborar
+  Fuentes:
+• https://www.philschmid.de/what-are-agent-swarms
+• https://arxiv.org/abs/2611.08615
+• https://huggingface.co/blog/training-swarms]]></description>
+<pubDate>Wed, 09 Dec 2026 12:39:17 +0200</pubDate>
+<itunes:duration>13:12</itunes:duration>
+<guid>https://www.ivoox.com/185104614</guid>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://static-1.ivoox.com/audios/d/8/3/2/d83293c744659c156c664b9ee423d6b2_XXL.jpg"/>
+</item>
+<item>
+<title><![CDATA[NTN 607 -   A2UI: el agente propone, tu app dispone]]></title>
+<link>https://www.ivoox.com/ntn-607-a2ui-agente-propone-audios-mp3_rf_184918814_1.html</link>
+<enclosure url="https://www.ivoox.com/ntn-607-a2ui-agente-propone_mf_184918814_feed_1.mp3" type="audio/mpeg" length="15155112"/>
+<description><![CDATA[  ¿Y si tu agente te arma la pantalla en vez de tirarte un muro de texto? Hoy: A2UI, el protocolo abierto de Google para UI generativa.
+•   JSON declarativo + catálogo de componentes aprobados
+• ⚖️ A2UI vs UI tradicional: cuándo sí y cuándo no
+•  ️ La IBM 3270 ya lo hacía… ¡en 1971!
+•  ️ Seguridad, testing y accesibilidad
+  Fuentes:
+• https://www.syncfusion.com/blogs/post/a2ui-vs-traditional-ui
+• https://a2ui.org]]></description>
+<pubDate>Mon, 07 Dec 2026 08:30:00 +0200</pubDate>
+<itunes:duration>15:47</itunes:duration>
+<guid>https://www.ivoox.com/184918814</guid>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://static-1.ivoox.com/audios/4/5/4/0/45400adbcef82b7d17c0faf98480ceaa_XXL.jpg"/>
+</item>
+<item>
 <title><![CDATA[NTN 606 -   XBOX CLI: La Consola Llega a la Consola]]></title>
 <link>https://www.ivoox.com/ntn-606-xbox-cli-la-consola-audios-mp3_rf_184794675_1.html</link>
 <enclosure url="https://www.ivoox.com/ntn-606-xbox-cli-la-consola_mf_184794675_feed_1.mp3" type="audio/mpeg" length="17175526"/>

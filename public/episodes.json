@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-08T13:47:04.559Z",
+  "generatedAt": "2026-12-09T15:41:42.329Z",
   "items": [
+    {
+      "title": "NTN 608 -   Agent Swarms: Más Agentes o Más Tokens?",
+      "description": "¡Episodio express sobre agent swarms!\r\n•   Las 4 piezas: coordinador, workers aislados, pizarra compartida y verificador\r\n•   Hearsay-II (1976): la pizarra original\r\n•   ¿El doble de rápido? Sí. ¿El doble de tokens? También\r\n•   Ya se puede entrenar a los agentes para colaborar\r\n  Fuentes:\r\n• https://www.philschmid.de/what-are-agent-swarms\r\n• https://arxiv.org/abs/2611.08615\r\n• https://huggingface.co/blog/training-swarms",
+      "pubDate": "Wed, 09 Dec 2026 12:39:17 +0200",
+      "link": "https://www.ivoox.com/ntn-608-agent-swarms-mas-agentes-audios-mp3_rf_185104614_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-608-agent-swarms-mas-agentes_mf_185104614_feed_1.mp3",
+      "imageUrl": "https://static-1.ivoox.com/audios/d/8/3/2/d83293c744659c156c664b9ee423d6b2_XXL.jpg",
+      "embedId": "185104614",
+      "embedUrl": "https://www.ivoox.com/player_ej_185104614_6_1.html?c1=d69776"
+    },
+    {
+      "title": "NTN 607 -   A2UI: el agente propone, tu app dispone",
+      "description": "¿Y si tu agente te arma la pantalla en vez de tirarte un muro de texto? Hoy: A2UI, el protocolo abierto de Google para UI generativa.\r\n•   JSON declarativo + catálogo de componentes aprobados\r\n• ⚖️ A2UI vs UI tradicional: cuándo sí y cuándo no\r\n•  ️ La IBM 3270 ya lo hacía… ¡en 1971!\r\n•  ️ Seguridad, testing y accesibilidad\r\n  Fuentes:\r\n• https://www.syncfusion.com/blogs/post/a2ui-vs-traditional-ui\r\n• https://a2ui.org",
+      "pubDate": "Mon, 07 Dec 2026 08:30:00 +0200",
+      "link": "https://www.ivoox.com/ntn-607-a2ui-agente-propone-audios-mp3_rf_184918814_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-607-a2ui-agente-propone_mf_184918814_feed_1.mp3",
+      "imageUrl": "https://static-1.ivoox.com/audios/4/5/4/0/45400adbcef82b7d17c0faf98480ceaa_XXL.jpg",
+      "embedId": "184918814",
+      "embedUrl": "https://www.ivoox.com/player_ej_184918814_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 606 -   XBOX CLI: La Consola Llega a la Consola",
       "description": "⌨️ ¡Express y bien geek! XBOX lanzó su CLI en public preview\r\n•   Scripts y agentes de IA con xbox --skill\r\n•  ️ Consolas retail como devkit y playtests de hasta 10.000 jugadores\r\n•   XNA 2006: la vez que XBOX ya abrió la puerta\r\n  Fuentes:\r\n• https://github.com/xbox/cli\r\n• https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/\r\n• https://x.com/asha_shar/status/2128202307942908195",
@@ -180,26 +200,6 @@
       "imageUrl": "https://static-2.ivoox.com/audios/1/a/6/7/1a672b8bc697eca7beb11893a3443e7e_XXL.jpg",
       "embedId": "182990549",
       "embedUrl": "https://www.ivoox.com/player_ej_182990549_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 588 -   Agent Loops vs Subagentes",
-      "description": "¿Tu agente de IA tiene un subagente por equipo? Spoiler: copiaste tu organigrama  \r\n\r\n• Qué es un agent loop y un subagente\r\n• Ley de Conway: el paper que Harvard rechazó\r\n• Cuándo fusionar subagentes en un solo loop\r\n\r\n ️ ¡Votanos en los Premios iVoox! https://go.ivoox.com/wv/premios26?c=5475\r\n  Fuentes:\r\n• https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop\r\n• http://www.melconway.com/Home/Committees_Paper.html",
-      "pubDate": "Tue, 27 Oct 2026 18:45:27 +0200",
-      "link": "https://www.ivoox.com/ntn-588-agent-loops-vs-subagentes-audios-mp3_rf_182870511_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-588-agent-loops-vs-subagentes_mf_182870511_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/c/a/9/5/ca950f09ab2f542a349f5f5a62b9cf5b_XXL.jpg",
-      "embedId": "182870511",
-      "embedUrl": "https://www.ivoox.com/player_ej_182870511_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 587 -   TED Talks: del aplauso al meme",
-      "description": "TED nació en 1984 perdiendo plata, conquistó YouTube y terminó siendo un meme  \r\n•   De Monterey a mil millones de vistas\r\n•   La pose de poder que no replicó\r\n•   TEDx, cristales en Valencia y la carta de 2012\r\n•   Las vistas no son evidencia\r\n  ¡Votá a NTN en los Premios iVoox!: https://go.ivoox.com/wv/premios26?c=5475\r\n  Fuentes:\r\n• https://www.ted.com/about/our-organization/history-of-ted\r\n• https://tedx.tumblr.com/post/37405280671/a-letter-to-the-tedx-community-on-tedx-and-bad",
-      "pubDate": "Sun, 25 Oct 2026 17:39:59 +0200",
-      "link": "https://www.ivoox.com/ntn-587-ted-talks-del-aplauso-audios-mp3_rf_182748986_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-587-ted-talks-del-aplauso_mf_182748986_feed_1.mp3",
-      "imageUrl": "https://static-2.ivoox.com/audios/9/5/a/d/95ad0cdba37e50fce910bfabf5801009_XXL.jpg",
-      "embedId": "182748986",
-      "embedUrl": "https://www.ivoox.com/player_ej_182748986_6_1.html?c1=d69776"
     }
   ]
 }
