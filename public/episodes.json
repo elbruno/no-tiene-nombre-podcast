@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-20T08:51:17.688Z",
+  "generatedAt": "2026-12-21T09:53:26.016Z",
   "items": [
+    {
+      "title": "NTN 612 -  ️ La IA empezó etiquetando perros",
+      "description": "La revolución de la IA no empezó con un algoritmo genial: empezó etiquetando fotos.\r\n•   Fei-Fei Li e ImageNet: sin subsidios y relegado a un póster\r\n•   49.000 personas de 167 países cobrando centavos\r\n•   AlexNet 2012: el campo entero dado vuelta\r\n•   El diccionario Oxford: 71 años de papelitos por correo\r\n  Fuentes:\r\n• https://arxiv.org/abs/1409.0575\r\n• https://restofworld.org/2025/the-ai-con-book-invisible-labor/\r\n• https://www.oed.com/information/about-the-oed/history-of-the-oed/",
+      "pubDate": "Sun, 20 Dec 2026 21:54:13 +0200",
+      "link": "https://www.ivoox.com/ntn-612-la-ia-empezo-etiquetando-audios-mp3_rf_185654239_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-612-la-ia-empezo-etiquetando_mf_185654239_feed_1.mp3",
+      "imageUrl": "https://static-1.ivoox.com/audios/f/d/3/c/fd3c3a453f2805bf7523b01435dfb70e_XXL.jpg",
+      "embedId": "185654239",
+      "embedUrl": "https://www.ivoox.com/player_ej_185654239_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 611 -   IA 2027: las 10 predicciones, parte 2",
       "description": "Parte 2 de las predicciones de IA para 2027: ¡las consecuencias!\r\n  ¿Pincha la burbuja?\r\n⚡ Sin luz ni memoria para tanta IA\r\n  China y los modelos abiertos\r\n  El día que un agente la mande\r\n ‍  ¿Quién contrata a un junior?\r\n  Fuentes:\r\n• https://www.iea.org/reports/key-questions-on-energy-and-ai\r\n• https://digitaleconomy.stanford.edu/news/canariesaug26/",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-1.ivoox.com/audios/4/b/3/c/4b3c477e3e1f8905d60486ecb1348e5a_XXL.jpg",
       "embedId": "183372480",
       "embedUrl": "https://www.ivoox.com/player_ej_183372480_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 592 -   IA operando IA, sin anestesia",
-      "description": "️ ¡Nuevo NTN! \r\n  El CEO de Proton llamó \"perdedores\" a los que piden pentest y canceló las re-entrevistas de IA \r\n  GPT-6 Astra editó el 0,016% de los pesos de Qwen: matemática de 7,9% a 48,1% \r\n  DeepSeek Harness arma plugins con un prompt \r\n\r\n  Fuentes: \r\n• https://www.404media.co/protons-ceo-cancels-ai-re-interviews/ \r\n• https://rikiyat.github.io/blog/weight-space-programming/ \r\n• https://x.com/DeepSeekHarness/status/2117256196227019194 \r\n\r\n  Votanos: https://go.ivoox.com/wv/premios26?c=5475",
-      "pubDate": "Tue, 03 Nov 2026 20:20:52 +0200",
-      "link": "https://www.ivoox.com/ntn-592-ia-operando-ia-sin-audios-mp3_rf_183238577_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-592-ia-operando-ia-sin_mf_183238577_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/0/d/6/d/0d6dc22a875129935e767db6bcc55832_XXL.jpg",
-      "embedId": "183238577",
-      "embedUrl": "https://www.ivoox.com/player_ej_183238577_6_1.html?c1=d69776"
     }
   ]
 }
