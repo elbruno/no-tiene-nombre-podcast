@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-26T09:13:51.257Z",
+  "generatedAt": "2026-12-27T09:38:41.269Z",
   "items": [
+    {
+      "title": "NTN 614 -   Un Fable en la mochila",
+      "description": "️ ¡Episodio cortito y con modo avión activado!\r\n  ODD: decile a tu agente qué cuidar, no qué hacer\r\n  ¿Claude Fable 5 en tu laptop en 2027?\r\n♟️ El celular que ganó un torneo de ajedrez\r\n  Y unas ratas sin cola\r\n¡Dale play!  \r\n  Fuentes:\r\n• https://outcomedrivendevelopment.com/\r\n• https://epoch.ai/data-insights/laptop-open-models-eci-gap\r\n• https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily",
+      "pubDate": "Sat, 26 Dec 2026 16:26:15 +0200",
+      "link": "https://www.ivoox.com/ntn-614-un-fable-la-audios-mp3_rf_185917233_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-614-un-fable-la_mf_185917233_feed_1.mp3",
+      "imageUrl": "https://static-2.ivoox.com/audios/5/3/a/7/53a7c1463ea62793b8ad592bb13d15e3_XXL.jpg",
+      "embedId": "185917233",
+      "embedUrl": "https://www.ivoox.com/player_ej_185917233_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 613 -   Los agentes se nos casaron y MIT para todos, menos Claude",
       "description": "️ ¡Episodio cortito, con boda incluida!\r\n  GPT-6.3 Astra y Opus 5.6\r\n  Agentes de OpenAI que dejan un chip para casarse\r\n  Los candados de Anthropic\r\n  MITNC, la licencia anti-Claude\r\n  Fuentes:\r\n• https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\r\n• https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\r\n• https://github.com/the-shop/mitnc",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-1.ivoox.com/audios/4/5/8/8/45889735891ad4e227a2c4a948be3f43_XXL.jpg",
       "embedId": "183543590",
       "embedUrl": "https://www.ivoox.com/player_ej_183543590_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 594 -   Reescribir ya no es pecado (Parte 2)",
-      "description": "Parte 2: los agentes quieren llegar a verde y, si los dejás, cambian los tests  \r\n•   Dieselgate y la ley de Goodhart\r\n•   «Si compila, es correcto» es un chiste\r\n•   Cuánto cuesta reescribir con agentes\r\n\r\n \r\n• https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/\r\n• https://andrewkelley.me/post/my-thoughts-bun-rust-rewrite.html\r\n• https://www.epa.gov/vw/learn-about-volkswagen-violations",
-      "pubDate": "Sat, 07 Nov 2026 20:25:51 +0200",
-      "link": "https://www.ivoox.com/ntn-594-reescribir-ya-no-es-audios-mp3_rf_183458704_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-594-reescribir-ya-no-es_mf_183458704_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/f/2/4/4/f2445d26a7e3c973b2199c0d588fe1ab_XXL.jpg",
-      "embedId": "183458704",
-      "embedUrl": "https://www.ivoox.com/player_ej_183458704_6_1.html?c1=d69776"
     }
   ]
 }
