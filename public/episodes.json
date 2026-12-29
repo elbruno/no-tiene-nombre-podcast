@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-28T10:34:31.428Z",
+  "generatedAt": "2026-12-29T10:13:56.647Z",
   "items": [
+    {
+      "title": "NTN 615 -   Lean: el lenguaje de programación de la IA",
+      "description": "¡La IA ayudó a demostrar Riemann en 17 millones de líneas! ¿Y quién la entiende?\r\n  Qué es Lean, el lenguaje que le toma examen a la IA\r\n ️ 1976: cuatro colores y una sala dividida\r\n  La prueba falsa que engañó al verificador\r\n ️ Ideas para tu código\r\n  Fuentes:\r\n• https://www.fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs\r\n• https://alpo.ge/remark.pdf\r\n• https://math.mit.edu/~drew/grh/",
+      "pubDate": "Mon, 28 Dec 2026 22:37:33 +0200",
+      "link": "https://www.ivoox.com/ntn-615-lean-lenguaje-de-audios-mp3_rf_185991731_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-615-lean-lenguaje-de_mf_185991731_feed_1.mp3",
+      "imageUrl": "https://static-2.ivoox.com/audios/9/0/7/f/907f4dd3b1f2061773de457afb3768a0_XXL.jpg",
+      "embedId": "185991731",
+      "embedUrl": "https://www.ivoox.com/player_ej_185991731_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 614 -   Un Fable en la mochila",
       "description": "️ ¡Episodio cortito y con modo avión activado!\r\n  ODD: decile a tu agente qué cuidar, no qué hacer\r\n  ¿Claude Fable 5 en tu laptop en 2027?\r\n♟️ El celular que ganó un torneo de ajedrez\r\n  Y unas ratas sin cola\r\n¡Dale play!  \r\n  Fuentes:\r\n• https://outcomedrivendevelopment.com/\r\n• https://epoch.ai/data-insights/laptop-open-models-eci-gap\r\n• https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-1.ivoox.com/audios/d/f/f/8/dff8d14babb7d690f555ac6e339d376e_XXL.jpg",
       "embedId": "183681792",
       "embedUrl": "https://www.ivoox.com/player_ej_183681792_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 595 -  ️ Espías, Chips y Corazones",
-      "description": "️ ¡Episodio de espías tech!\r\n•   Nvidia investiga a su CEO, Jensen Huang, por su relación con una presunta espía china\r\n•   75 centavos que destaparon a un hacker de la KGB\r\n•   Google, Apple y cómo NO llevarte secretos del laburo\r\n  ¡Votá a NTN! https://go.ivoox.com/wv/premios26?c=5475\r\n  Fuentes:\r\n• https://www.cbsnews.com/news/nvidia-jensen-huang-investigation-china-intelligence/\r\n• https://www.theregister.com/2026/01/30/google_engineer_convicted_ai_secrets_china/",
-      "pubDate": "Mon, 09 Nov 2026 17:40:25 +0200",
-      "link": "https://www.ivoox.com/ntn-595-espias-chips-corazones-audios-mp3_rf_183543590_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-595-espias-chips-corazones_mf_183543590_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/4/5/8/8/45889735891ad4e227a2c4a948be3f43_XXL.jpg",
-      "embedId": "183543590",
-      "embedUrl": "https://www.ivoox.com/player_ej_183543590_6_1.html?c1=d69776"
     }
   ]
 }
