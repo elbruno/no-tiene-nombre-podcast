@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-31T09:58:08.014Z",
+  "generatedAt": "2027-01-01T10:28:15.090Z",
   "items": [
+    {
+      "title": "NTN 616 -  ️ Roban a Google, Claude te mira",
+      "description": "¡Último episodio del año, en 10 minutos!\r\n  Copian código de Gemini en Navidad\r\n  El test oculto de Claude Desktop\r\n  Qué hacer hoy\r\n  Fuentes:\r\n• https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\r\n• https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\r\n• https://x.com/addyosmani/status/2137782466043654191\r\n• https://symbolic.software/blog/2026-12-29-umber-finch/",
+      "pubDate": "Thu, 31 Dec 2026 21:56:32 +0200",
+      "link": "https://www.ivoox.com/ntn-616-roban-a-google-claude-audios-mp3_rf_186142794_1.html",
+      "audioUrl": "https://www.ivoox.com/ntn-616-roban-a-google-claude_mf_186142794_feed_1.mp3",
+      "imageUrl": "https://static-1.ivoox.com/audios/e/8/8/0/e8805c92ece1983ec19f7541e41cb711_XXL.jpg",
+      "embedId": "186142794",
+      "embedUrl": "https://www.ivoox.com/player_ej_186142794_6_1.html?c1=d69776"
+    },
     {
       "title": "NTN 615 -   Lean: el lenguaje de programación de la IA",
       "description": "¡La IA ayudó a demostrar Riemann en 17 millones de líneas! ¿Y quién la entiende?\r\n  Qué es Lean, el lenguaje que le toma examen a la IA\r\n ️ 1976: cuatro colores y una sala dividida\r\n  La prueba falsa que engañó al verificador\r\n ️ Ideas para tu código\r\n  Fuentes:\r\n• https://www.fastcompany.com/91661678/the-programming-language-behind-ais-biggest-math-breakthroughs\r\n• https://alpo.ge/remark.pdf\r\n• https://math.mit.edu/~drew/grh/",
@@ -190,16 +200,6 @@
       "imageUrl": "https://static-1.ivoox.com/canales/0/c/5/7/0c57a9be021d99484cb9580ef113bfb7_XXL.jpg",
       "embedId": "183782975",
       "embedUrl": "https://www.ivoox.com/player_ej_183782975_6_1.html?c1=d69776"
-    },
-    {
-      "title": "NTN 596 -  ️ Espías, Chips y Planillas",
-      "description": "️ ¡Episodio express de NO TIENE NOMBRE!\r\n  Claude se arma la oficina: Sheets, Whiteboards, Data y Meetings\r\n ️ Nvidia, Megaspeed y Alice Huang: ¿chips prohibidos rumbo a China?\r\n  Bonus 1987: congresistas a martillazos contra Toshiba\r\n  ¡Votanos en los Premios iVoox! https://go.ivoox.com/wv/premios26?c=5475\r\n  Fuentes:\r\n• https://www.engadget.com/2312177/anthropic-takes-on-google-and-microsoft-with-claude-sheets/\r\n• https://www.cnbc.com/2026/11/09/megaspeed-nvidia-jensen-huang-alice-huang.html",
-      "pubDate": "Wed, 11 Nov 2026 15:53:54 +0200",
-      "link": "https://www.ivoox.com/ntn-596-espias-chips-planillas-audios-mp3_rf_183681792_1.html",
-      "audioUrl": "https://www.ivoox.com/ntn-596-espias-chips-planillas_mf_183681792_feed_1.mp3",
-      "imageUrl": "https://static-1.ivoox.com/audios/d/f/f/8/dff8d14babb7d690f555ac6e339d376e_XXL.jpg",
-      "embedId": "183681792",
-      "embedUrl": "https://www.ivoox.com/player_ej_183681792_6_1.html?c1=d69776"
     }
   ]
 }
